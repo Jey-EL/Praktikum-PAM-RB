@@ -1,0 +1,8 @@
+# Android Studio / IntelliJ
+.idea/
+**/.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
