@@ -3,10 +3,7 @@
 Nama: Jundi Lamtara  
 NIM: 124140190  
 GitHub: Jey-EL  
-
-## Repository
-
-https://github.com/Jey-EL/Praktikum1-PAM
+Repo: [Tugas P1](https://github.com/Jey-EL/Praktikum-PAM-RB/tree/main/P1%20-%20Pengenalan%20MK%20dan%20Setup%20Environment%20-%20Tugas)
 
 ## Screenshot Aplikasi
 
