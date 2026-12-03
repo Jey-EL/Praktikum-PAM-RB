@@ -1,6 +1,6 @@
 # Praktikum PAM RB
 
-Repository ini digunakan untuk menyimpan dan mendokumentasikan hasil pengerjaan praktikum mata kuliah **Pengembangan Aplikasi Mobile (PAM)**.
+Repository ini digunakan untuk menyimpan dan mendokumentasikan hasil pengerjaan tugas praktikum mata kuliah **Pengembangan Aplikasi Mobile (PAM)**.
 
 ## Informasi Mahasiswa
 
