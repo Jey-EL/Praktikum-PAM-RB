@@ -3,10 +3,7 @@
 Nama: Jundi Lamtara  
 NIM: 124140190  
 GitHub: Jey-EL  
-
-## Repository
-
-https://github.com/Jey-EL/NewsFeedSimulator
+Repo: [Tugas](https://github.com/Jey-EL/Praktikum-PAM-RB/tree/main/P2%20-%20Advanced%20Kotlin%20Coroutines%20Flow%20-%20Tugas)
 
 ## Cara Menjalankan
 
