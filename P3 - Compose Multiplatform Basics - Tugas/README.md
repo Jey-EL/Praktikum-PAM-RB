@@ -1,16 +1,9 @@
-# My Profile App
-
-Aplikasi profil sederhana yang dibuat menggunakan Kotlin dan Jetpack Compose.
-
 ## Identitas
 
 Nama: Jundi Lamtara  
 NIM: 124140190  
 GitHub: Jey-EL  
-
-## Repository
-
-https://github.com/Jey-EL/MyProfileApp
+Repo: [Tugas](https://github.com/Jey-EL/Praktikum-PAM-RB/tree/main/P3%20-%20Compose%20Multiplatform%20Basics%20-%20Tugas)
 
 ## Deskripsi
 
